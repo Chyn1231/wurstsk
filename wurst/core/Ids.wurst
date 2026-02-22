@@ -1,0 +1,8 @@
+package core
+
+// Put your rawcodes here to avoid magic numbers everywhere.
+// Example:
+// public constant int ABIL_FIREBALL = 'A001'
+// public constant int UNIT_HERO_MAGE = 'H000'
+
+public constant int DUMMY = 'h000' // placeholder; change/remove freely

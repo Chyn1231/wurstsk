@@ -1,0 +1,22 @@
+package core
+
+import NoWurst
+
+public class Debug
+    static boolean enabled = true
+
+    public static function init()
+        // placeholder: you can later load from gamecache/hashtable if you want
+        enabled = true
+
+    public static function log(string msg)
+        if enabled
+            print("[DBG] " + msg)
+
+    public static function warn(string msg)
+        if enabled
+            print("[WARN] " + msg)
+
+    public static function assert(boolean cond, string msg)
+        if not cond
+            print("[ASSERT] " + msg)

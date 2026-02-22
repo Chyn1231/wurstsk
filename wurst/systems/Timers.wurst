@@ -1,0 +1,15 @@
+package systems
+
+import NoWurst
+
+public class Timers
+    public static function init()
+        // nothing yet; keep for future expansion
+        // e.g. timer pooling, profiling, etc.
+
+    public static function after(real seconds, function callback)
+        let t = CreateTimer()
+        TimerStart(t, seconds, false, () ->
+            DestroyTimer(t)
+            callback()
+        )

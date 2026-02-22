@@ -1,0 +1,9 @@
+package skeleton
+
+import core.Debug
+import systems.Timers
+
+public function init()
+    Debug.init()
+    Timers.init()
+    Debug.log("Skeleton initialized.")

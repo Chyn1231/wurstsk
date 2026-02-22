@@ -1,0 +1,11 @@
+package core
+
+import NoWurst
+
+public class Events
+    // Registers a callback for EVENT_PLAYER_UNIT_SPELL_EFFECT for all players.
+    public static function onAnySpellEffect(function callback)
+        let t = CreateTrigger()
+        for p = 0 to bj_MAX_PLAYER_SLOTS - 1
+            TriggerRegisterPlayerUnitEvent(t, Player(p), EVENT_PLAYER_UNIT_SPELL_EFFECT, null)
+        TriggerAddAction(t, () -> callback())
